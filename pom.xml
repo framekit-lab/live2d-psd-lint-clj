@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>net.clojars.framekit</groupId>
+  <artifactId>live2d-psd-lint</artifactId>
+  <version>0.1.0</version>
+  <packaging>jar</packaging>
+  <name>live2d-psd-lint</name>
+  <description>Zero-dependency Clojure library for validating Live2D Cubism PSD layer manifests: canonical 7-part group checks, _L/_R symmetry pairing, essential rig coverage scoring, and layer hygiene diagnostics.</description>
+  <url>https://makevtuber.com/live2d-layer-splitter</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <scm>
+    <url>https://github.com/framekit-lab/live2d-psd-lint-clj</url>
+    <connection>scm:git:git://github.com/framekit-lab/live2d-psd-lint-clj.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/framekit-lab/live2d-psd-lint-clj.git</developerConnection>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>org.clojure</groupId>
+      <artifactId>clojure</artifactId>
+      <version>1.11.1</version>
+    </dependency>
+  </dependencies>
+</project>
